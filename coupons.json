@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-27T12:00:00Z",
+  "defaultProductId": "pro_unlock",
+  "products": {
+    "pro_unlock": { "basePriceCaption": null },
+    "pro_unlock_50": { "percentOff": 50 }
+  },
+  "coupons": [
+    {
+      "code": "SUPPORT",
+      "label": "50% off",
+      "productId": "pro_unlock_50",
+      "validFrom": "2026-12-01T00:00:00Z",
+      "validUntil": "2027-04-01T00:00:00Z"
+    }
+  ]
+}
